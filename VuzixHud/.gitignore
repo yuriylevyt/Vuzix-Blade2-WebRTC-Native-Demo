@@ -1,0 +1,13 @@
+/META-INF
+*.iml
+.idea
+.gradle
+/local.properties
+/gradle.properties
+.DS_Store
+**/build
+/captures
+/dist
+.idea/
+.vscode/
+yarn.lock/
